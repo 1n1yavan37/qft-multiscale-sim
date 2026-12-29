@@ -1,0 +1,6 @@
+numpy
+numba
+pyqtgraph
+PyQt6
+imageio-ffmpeg
+pyobjc-framework-Metal; sys_platform == 'darwin'

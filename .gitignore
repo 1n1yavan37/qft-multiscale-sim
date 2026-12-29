@@ -1,0 +1,8 @@
+hpc_runs/
+*.dat
+*.mp4
+*.npz
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
